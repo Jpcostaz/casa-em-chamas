@@ -19,7 +19,7 @@ A navegação acontece por meio de diferentes páginas HTML, cada uma representa
 
 ## 🌐 Acesse o projeto
 
-[🎮 Jogar Casa em Chamas](LINK_DO_SITE)
+[🎮 Jogar Casa em Chamas](https://jpcostaz.github.io/casa-em-chamas/)
 
 ## 🚀 Como executar localmente
 
