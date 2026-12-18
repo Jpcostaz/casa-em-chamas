@@ -25,7 +25,7 @@ A navegação acontece por meio de diferentes páginas HTML, cada uma representa
 
 1. Clone este repositório:
    ```bash
-   git clone URL_DO_REPOSITORIO
+   git clone https://github.com/Jpcostaz/casa-em-chamas.git
    ```
 2. Abra a pasta do projeto.
 3. Execute o arquivo `index.html` em seu navegador para iniciar o jogo.
